@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keihan-calendar"
+version = "2.0.0"
+description = "Modern Jalali (Shamsi / Persian) calendar and date picker for tkinter and CustomTkinter"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "Meisam Shabany", email = "meisam.shabany@gmail.com" }]
+keywords = ["jalali", "shamsi", "persian", "calendar", "datepicker", "tkinter", "customtkinter"]
+dependencies = ["jdatetime>=4.0"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: User Interfaces",
+    "Natural Language :: Persian",
+]
+
+[project.optional-dependencies]
+ctk = ["customtkinter>=5.2"]
+linux = ["arabic-reshaper>=3.0", "python-bidi>=0.4"]
+all = ["customtkinter>=5.2", "arabic-reshaper>=3.0", "python-bidi>=0.4"]
+dev = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/meysamShabany/keihan_calender"
+
+[tool.setuptools]
+packages = ["keihan_calendar"]
+py-modules = ["persian_calender"]
